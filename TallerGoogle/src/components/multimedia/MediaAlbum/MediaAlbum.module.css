@@ -1,0 +1,29 @@
+.album {
+  margin-block: 1.5rem;
+}
+.heading {
+  margin: 0 0 0.9rem;
+  font-size: clamp(1.16rem, 2vw, 1.55rem);
+}
+.heading span {
+  margin-inline-start: 0.25rem;
+  font: 600 0.74rem var(--font-mono);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(10.4rem, 100%), 1fr));
+  gap: 0.7rem;
+}
+.more {
+  margin-top: 0.85rem;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid currentColor;
+  background: transparent;
+  color: inherit;
+  border-radius: 0.25rem;
+  font-weight: 650;
+}
+.more:hover {
+  text-decoration: underline;
+}

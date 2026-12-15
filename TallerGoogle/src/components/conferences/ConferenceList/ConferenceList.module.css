@@ -1,0 +1,108 @@
+.browser {
+  padding-bottom: clamp(3.2rem, 7vw, 5.5rem);
+}
+.controls {
+  padding: clamp(1rem, 2.5vw, 1.55rem);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+.fields {
+  display: grid;
+  grid-template-columns: minmax(0, 2.1fr) minmax(12rem, 1fr);
+  gap: 1rem;
+}
+.fields > label > span:first-child {
+  display: block;
+  margin-block-end: 0.4rem;
+  color: var(--muted);
+  font-size: 0.87rem;
+  font-weight: 600;
+}
+.search {
+  position: relative;
+  display: block;
+}
+.search svg {
+  position: absolute;
+  top: 50%;
+  left: 0.77rem;
+  transform: translateY(-50%);
+  color: var(--muted);
+  pointer-events: none;
+}
+.search input {
+  padding-inline-start: 2.35rem;
+}
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 1.1rem;
+}
+.filters button {
+  display: flex;
+  min-height: 2.75rem;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.38rem 0.72rem;
+  border: 1px solid var(--line);
+  border-radius: 0.28rem;
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 0.85rem;
+  transition:
+    color var(--transition),
+    border-color var(--transition),
+    background var(--transition);
+}
+.filters button svg {
+  color: var(--topic);
+}
+.filters button:hover {
+  color: var(--text);
+  border-color: var(--subtle);
+}
+.filters button[aria-pressed='true'] {
+  border-color: var(--topic);
+  background: color-mix(in srgb, var(--topic) 12%, var(--surface));
+  color: var(--topic);
+}
+.resultsHead {
+  display: flex;
+  min-height: 4.75rem;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 1rem;
+  padding-block: 0.65rem;
+}
+.resultsHead h2 {
+  font-size: 1.55rem;
+  letter-spacing: -0.03em;
+}
+.resultsHead p {
+  color: var(--subtle);
+  font: 0.79rem/1.5 var(--font-mono);
+}
+.reset {
+  min-height: 2.75rem;
+  margin-inline-start: auto;
+  padding: 0.3rem 0.55rem;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font-size: 0.88rem;
+  text-decoration: underline;
+  text-underline-offset: 0.2rem;
+}
+.results {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+@media (max-width: 44rem) {
+  .fields,
+  .results {
+    grid-template-columns: 1fr;
+  }
+}

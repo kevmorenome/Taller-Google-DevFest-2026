@@ -1,0 +1,36 @@
+.footer {
+  border-top: 1px solid var(--line);
+  background: var(--surface);
+}
+.inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  padding-block: 1.8rem;
+}
+.brand {
+  font: 750 1.18rem/1.2 var(--font-display);
+  letter-spacing: -0.025em;
+}
+.inner p {
+  margin-top: 0.3rem;
+  color: var(--subtle);
+  font-size: 0.86rem;
+}
+.inner nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.2rem;
+}
+.inner nav a {
+  display: flex;
+  min-height: 2.75rem;
+  align-items: center;
+  color: var(--muted);
+  font-size: 0.87rem;
+}
+.inner a:hover {
+  color: var(--accent);
+}

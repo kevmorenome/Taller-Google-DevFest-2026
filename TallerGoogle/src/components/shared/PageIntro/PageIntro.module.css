@@ -1,0 +1,16 @@
+.intro {
+  padding-block: clamp(2.6rem, 6.75vw, 5.3rem) clamp(1.85rem, 4vw, 3.05rem);
+}
+.intro h1 {
+  margin-block: 0.55rem 0.9rem;
+  font-size: clamp(2.45rem, 6.1vw, 5.45rem);
+  font-weight: 770;
+  letter-spacing: -0.064em;
+  text-align: left;
+  text-wrap: initial;
+}
+.description {
+  max-width: 46rem;
+  color: var(--muted);
+  font-size: clamp(1rem, 2vw, 1.15rem);
+}

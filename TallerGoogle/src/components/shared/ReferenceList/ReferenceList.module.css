@@ -1,0 +1,44 @@
+.list {
+  margin-top: 0.65rem;
+  padding: 0;
+  list-style: none;
+}
+.item {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: 1.4rem minmax(0, 1fr);
+  align-items: start;
+  gap: 0.7rem;
+  padding-block: 0.95rem;
+  border-top: 1px solid var(--reference-line, var(--line));
+}
+.icon {
+  margin-top: 0.12rem;
+  color: var(--reference-accent, var(--topic));
+}
+.kind {
+  color: var(--reference-accent, var(--topic));
+  font: 650 0.75rem/1.5 var(--font-mono);
+}
+.item h3 {
+  margin: 0.25rem 0;
+  font-size: clamp(1.02rem, 1.8vw, 1.24rem);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.item h3 a {
+  text-decoration: underline;
+  text-decoration-color: var(--reference-accent, var(--topic));
+  text-underline-offset: 0.18em;
+}
+.item h3 a:hover {
+  color: var(--reference-accent, var(--topic));
+}
+.publisher,
+.note {
+  color: var(--reference-muted, var(--muted));
+  font-size: 0.9rem;
+}
+.note {
+  margin-top: 0.3rem;
+}

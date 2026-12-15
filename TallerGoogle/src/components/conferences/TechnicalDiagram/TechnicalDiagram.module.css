@@ -1,0 +1,78 @@
+.figure {
+  margin-block: 1.3rem 0.25rem;
+  padding: clamp(0.9rem, 2vw, 1.4rem);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  --focus-color: var(--topic);
+}
+.figure h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 1.17rem;
+  letter-spacing: -0.015em;
+}
+.figure h3 svg {
+  flex: 0 0 auto;
+  color: var(--topic);
+}
+.figure figcaption > p {
+  margin-top: 0.35rem;
+  color: var(--muted);
+  font-size: 0.91rem;
+}
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(7.2rem, 100%), 1fr));
+  gap: 0.5rem;
+  margin: 1rem 0;
+  padding: 0;
+  list-style: none;
+}
+.steps button {
+  display: flex;
+  width: 100%;
+  min-height: 3.35rem;
+  height: 100%;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 0.48rem;
+  border: 1px solid #586163;
+  border-radius: 0.24rem;
+  background: var(--surface-raised);
+  color: var(--text);
+  font-size: 0.82rem;
+  font-weight: 630;
+  line-height: 1.25;
+  text-align: left;
+}
+.steps button:hover,
+.steps button[aria-pressed='true'] {
+  border-color: var(--topic);
+  background: color-mix(in srgb, var(--topic) 10%, var(--surface-raised));
+}
+.marker {
+  display: grid;
+  width: 1.3rem;
+  height: 1.3rem;
+  flex-shrink: 0;
+  place-items: center;
+  border: 1px solid #647072;
+  border-radius: 50%;
+  color: var(--topic);
+  font: 650 0.72rem var(--font-mono);
+}
+.detail {
+  min-height: 6.2rem;
+  padding: 0.6rem 0.85rem;
+  border-inline-start: 2px solid var(--topic);
+  background: var(--surface-raised);
+  font-size: 0.91rem;
+}
+.label {
+  margin-bottom: 0.3rem;
+  color: var(--topic);
+  font: 600 0.79rem/1.4 var(--font-mono);
+}
